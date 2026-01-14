@@ -43,7 +43,7 @@ This package includes:
 
 ```bash
 # 1. Clone this repo
-git clone https://github.com/YOUR_USERNAME/claude-hookify-versioning.git
+git clone https://github.com/JaipuriaAI/claude-hookify-versioning.git
 cd claude-hookify-versioning
 
 # 2. Copy hooks to your project
@@ -66,10 +66,10 @@ mkdir -p .claude
 
 # Download both hooks
 curl -o .claude/hookify.version-update-reminder.local.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/claude-hookify-versioning/main/.claude/hooks/hookify.version-update-reminder.local.md
+  https://raw.githubusercontent.com/JaipuriaAI/claude-hookify-versioning/main/.claude/hooks/hookify.version-update-reminder.local.md
 
 curl -o .claude/hookify.version-check-before-stop.local.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/claude-hookify-versioning/main/.claude/hooks/hookify.version-check-before-stop.local.md
+  https://raw.githubusercontent.com/JaipuriaAI/claude-hookify-versioning/main/.claude/hooks/hookify.version-check-before-stop.local.md
 ```
 
 ### Option 3: Git Submodule
@@ -77,7 +77,7 @@ curl -o .claude/hookify.version-check-before-stop.local.md \
 ```bash
 # Add as submodule (for keeping hooks up-to-date)
 cd YOUR_PROJECT_PATH
-git submodule add https://github.com/YOUR_USERNAME/claude-hookify-versioning.git .claude/versioning
+git submodule add https://github.com/JaipuriaAI/claude-hookify-versioning.git .claude/versioning
 ln -s .claude/versioning/.claude/hooks/* .claude/
 ```
 
@@ -264,8 +264,8 @@ Created for the [Rehearsal AI](https://tryrehearsal.ai) project.
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/claude-hookify-versioning/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/claude-hookify-versioning/discussions)
+- **Issues**: [GitHub Issues](https://github.com/JaipuriaAI/claude-hookify-versioning/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/JaipuriaAI/claude-hookify-versioning/discussions)
 - **Email**: support@gradeless.ai
 
 ---

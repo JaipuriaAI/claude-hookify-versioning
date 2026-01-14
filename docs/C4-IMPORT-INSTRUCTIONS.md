@@ -244,7 +244,7 @@ cp .claude/hooks/hookify.version-check-before-stop.local.md \
 # Create central hooks repository
 mkdir -p ~/claude-hooks
 cd ~/claude-hooks
-git clone https://github.com/YOUR_USERNAME/claude-hookify-versioning.git
+git clone https://github.com/JaipuriaAI/claude-hookify-versioning.git
 
 # Link to your project
 cd /path/to/your-project
@@ -268,7 +268,7 @@ ln -s ~/claude-hooks/claude-hookify-versioning/.claude/hooks/hookify.version-che
 cd /path/to/your-project
 
 # Add as submodule
-git submodule add https://github.com/YOUR_USERNAME/claude-hookify-versioning.git \
+git submodule add https://github.com/JaipuriaAI/claude-hookify-versioning.git \
   .claude/versioning
 
 # Create symbolic links
@@ -471,7 +471,7 @@ version = "1.0.0"  # Update this
 
 1. **Add hooks via submodule** (Method C)
    ```bash
-   git submodule add https://github.com/YOUR_USERNAME/claude-hookify-versioning.git .claude/versioning
+   git submodule add https://github.com/JaipuriaAI/claude-hookify-versioning.git .claude/versioning
    ln -s .claude/versioning/.claude/hooks/* .claude/
    git add .gitmodules .claude/versioning .claude/hookify.*
    git commit -m "feat: Add team versioning hooks"

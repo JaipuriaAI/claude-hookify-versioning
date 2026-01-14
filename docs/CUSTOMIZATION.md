@@ -576,7 +576,7 @@ To modify hooks:
 
 See real-world examples:
 - [Rehearsal AI](https://github.com/YOUR_ORG/rehearsal-frontpage/.claude/)
-- [More examples](https://github.com/YOUR_USERNAME/claude-hookify-examples)
+- [More examples](https://github.com/JaipuriaAI/claude-hookify-examples)
 
 ---
 
